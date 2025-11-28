@@ -8,16 +8,16 @@ Features:
 - Creates structured dataset folders
 - Ideal for training ML models (logo classification, fake vs real detection)
 Project Structure:
-build_dataset.py – dataset builder
-scan_logo.py – logo scanner
+  b.py – dataset builder
+  d.py – logo scanner
 dataset/real/
 dataset/fake/
 Installation:
 pip install opencv-python pillow requests numpy
 pip install opencv-contrib-python # if ORB fails
 Usage:
-python build_dataset.py
-python scan_logo.py
+python b.py
+python d.py
 Time Complexity:
 O(B × N × W × H)
 Space Complexity:
